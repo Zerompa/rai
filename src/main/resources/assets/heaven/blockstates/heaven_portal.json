@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "heaven:block/heaven_portal"
+  },
+  "axis=z": {
+   "model": "heaven:block/heaven_portal",
+   "y": 90
+  }
+ }
+}

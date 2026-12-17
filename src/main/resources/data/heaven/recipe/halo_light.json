@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "NGN",
+  "GSG",
+  "NGN"
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:gold_nugget"
+  },
+  "G": {
+   "item": "minecraft:glowstone_dust"
+  },
+  "S": {
+   "item": "heaven:marble"
+  }
+ },
+ "result": {
+  "id": "heaven:halo_light",
+  "count": 2
+ }
+}

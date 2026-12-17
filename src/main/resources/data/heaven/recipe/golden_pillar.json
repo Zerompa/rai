@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "G",
+  "Q",
+  "G"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "Q": {
+   "item": "heaven:marble"
+  }
+ },
+ "result": {
+  "id": "heaven:golden_pillar",
+  "count": 2
+ }
+}

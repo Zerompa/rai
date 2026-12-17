@@ -1,0 +1,179 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.6,
+ "downfall": 0.0,
+ "creature_spawn_probability": 0.25,
+ "effects": {
+  "sky_color": 12575743,
+  "fog_color": 16777215,
+  "water_color": 10475775,
+  "water_fog_color": 14676991
+ },
+ "spawners": {
+  "monster": [
+   {
+    "type": "minecraft:zombie",
+    "weight": 20,
+    "minCount": 2,
+    "maxCount": 4
+   },
+   {
+    "type": "minecraft:skeleton",
+    "weight": 20,
+    "minCount": 2,
+    "maxCount": 4
+   },
+   {
+    "type": "minecraft:creeper",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:spider",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:enderman",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "minecraft:witch",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 1
+   },
+   {
+    "type": "minecraft:slime",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "minecraft:zombie_villager",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "minecraft:pillager",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "creature": [
+   {
+    "type": "minecraft:cow",
+    "weight": 8,
+    "minCount": 2,
+    "maxCount": 4
+   },
+   {
+    "type": "minecraft:pig",
+    "weight": 8,
+    "minCount": 2,
+    "maxCount": 4
+   },
+   {
+    "type": "minecraft:sheep",
+    "weight": 10,
+    "minCount": 2,
+    "maxCount": 4
+   },
+   {
+    "type": "minecraft:chicken",
+    "weight": 10,
+    "minCount": 3,
+    "maxCount": 5
+   },
+   {
+    "type": "minecraft:horse",
+    "weight": 5,
+    "minCount": 2,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:donkey",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "minecraft:llama",
+    "weight": 3,
+    "minCount": 2,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:rabbit",
+    "weight": 4,
+    "minCount": 2,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:wolf",
+    "weight": 4,
+    "minCount": 2,
+    "maxCount": 4
+   },
+   {
+    "type": "minecraft:fox",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "minecraft:goat",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "minecraft:cat",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "minecraft:villager",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:iron_golem",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "ambient": [],
+  "axolotls": [],
+  "underground_water_creature": [],
+  "water_creature": [],
+  "water_ambient": [],
+  "misc": []
+ },
+ "spawn_costs": {},
+ "carvers": [],
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "heaven:palace"
+  ],
+  []
+ ]
+}

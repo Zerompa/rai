@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "heaven:block/golden_pillar_top",
+  "side": "heaven:block/golden_pillar_side"
+ }
+}

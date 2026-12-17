@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "heaven:block/golden_pillar"
+  },
+  "axis=z": {
+   "model": "heaven:block/golden_pillar",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "heaven:block/golden_pillar",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

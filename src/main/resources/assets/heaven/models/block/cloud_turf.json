@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "heaven:block/cloud_turf_top",
+  "side": "heaven:block/cloud_turf_side",
+  "bottom": "heaven:block/cloud_stone"
+ }
+}
